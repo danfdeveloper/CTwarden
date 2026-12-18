@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctwarden-service"
+version = "0.1.0"
+description = "Web service for the ctwarden CT log monitor"
+requires-python = ">=3.12"
+dependencies = [
+    "ctwarden",
+    "fastapi",
+    "sqlalchemy>=2",
+    "psycopg[binary]",
+    "uvicorn",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "httpx2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,5 @@
+# ctwarden run: restart within 5 minutes, health check every 15, backup at 4:00.
+# Installed with: (crontab -l; cat ops/crontab.txt) | crontab -   (remove with crontab -e)
+*/5 * * * * $HOME/cse4402/ctlog2/ops/start.sh >> $HOME/ctwarden-run/cron.log 2>&1
+*/15 * * * * $HOME/cse4402/ctlog2/ops/check.sh > /dev/null 2>> $HOME/ctwarden-run/cron.log
+0 4 * * * $HOME/cse4402/ctlog2/ops/backup.sh >> $HOME/ctwarden-run/backup.log 2>&1

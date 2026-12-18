@@ -1,0 +1,5 @@
+"Subject","Subject Key Identifier (Hex)","Intermediate Certificate","Recognized CAA Domains",
+"CN=YR2; O=Let's Encrypt; C=US","40152D2679ED32209EDF9A721DD6321F810C810C","YR2","letsencrypt.org"
+"CN=YR3; O=Let's Encrypt; C=US","696529F933F809B642D5E1F3B5B59D1F5F7A227C","YR3","letsencrypt.org"
+"CN=GeoTrust G5 TLS CN RSA4096 SHA384 2022 CA1; O=DigiCert, Inc.; C=US","C4A81AD447220E89DA30AC768FF9335C1591B9CC","GeoTrust G5 TLS CN RSA4096 SHA384 2022 CA1","www.digicert.com, digicert.com, digicert.ne.jp, cybertrust.ne.jp, thawte.com, geotrust.com, rapidssl.com, symantec.com, volusion.digitalcertvalidation.com, stratossl.digitalcertvalidation.com, intermediatecertificate.digitalcertvalidation.com, 1and1.digitalcertvalidation.com, amazon.com, amazontrust.com, awstrust.com, amazonaws.com, digitalcertvalidation.com, quovadisglobal.com"
+"CN=CMCA EV SSL CA; O=Aspire Technologies; C=CN","16451C7F35E91B60613AA994F7232EBD9007C4F2","CMCA EV SSL CA",""
