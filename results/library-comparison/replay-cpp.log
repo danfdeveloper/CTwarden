@@ -1,0 +1,5 @@
+{"ca":66,"certs":1287108,"entries":1287108,"entries_per_second":34057.6,"flagged":66,"lookalike":36533,"lookalike_subdomain_embed":53,"lookalike_tld_swap":8743,"lookalike_typo":5218,"lookalike_word_added":24227,"matched":36539,"matched_direct":6,"precerts":807186,"results":36605,"seconds":37.792,"wildcard":242530}
+
+real	0m38.736s
+user	0m37.656s
+sys	0m1.024s

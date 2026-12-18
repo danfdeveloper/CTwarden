@@ -1,0 +1,16 @@
+run                   started (UTC)              last snapshot              ended  down before (h)        code
+--------  -------------------------  -------------------------  -----------------  ---------------  ----------
+fd9681ff  2026-12-07T07:50:05+00:00  2026-12-07T17:33:58+00:00            stopped                -  76da198df1
+e44c7a67  2026-12-07T17:34:04+00:00  2026-12-08T00:35:44+00:00  crashed or killed              0.0  7697a6c052
+316cca33  2026-12-08T01:15:05+00:00  2026-12-08T01:30:49+00:00            stopped              0.7  7697a6c052
+3e3ecdde  2026-12-08T02:02:19+00:00                          -  crashed or killed              0.5  7697a6c052
+248fe6e9  2026-12-08T02:05:05+00:00                          -  crashed or killed              0.6  7697a6c052
+de767653  2026-12-08T02:10:04+00:00  2026-12-08T04:25:10+00:00  crashed or killed              0.7  7697a6c052
+7ca030c1  2026-12-08T04:30:04+00:00  2026-12-14T16:38:53+00:00            stopped              0.1  7697a6c052
+
+7 run(s); recorded 175.4 h of 176.8 h (99.2%)
+note: the runs used different code; see the code column
+
+real	0m9.075s
+user	0m1.913s
+sys	0m6.927s

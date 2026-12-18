@@ -1,0 +1,20 @@
+fuzzer         variants  detected  recall  techniques
+homoglyph        419061    340367   81.2%  {'typo': 339614, 'homoglyph': 3384, 'word_added': 85}
+insertion          7205      7205  100.0%  {'typo': 7205, 'word_added': 576}
+addition           3816      3814   99.9%  {'typo': 3814, 'word_added': 3276}
+replacement        3658      3658  100.0%  {'typo': 3658}
+bitsquatting       3469      3469  100.0%  {'typo': 3469}
+omission            729       727   99.7%  {'typo': 727}
+hyphenation         655       655  100.0%  {'typo': 655}
+transposition       615       615  100.0%  {'typo': 615}
+subdomain           553       148   26.8%  {'typo': 148}
+vowel-swap          548       548  100.0%  {'typo': 548}
+repetition          372       372  100.0%  {'typo': 372, 'word_added': 71}
+plural              198       196   99.0%  {'typo': 196}
+various             176       161   91.5%  {'word_added': 161}
+cyrillic             28         8   28.6%  {'homoglyph': 7, 'typo': 2}
+all              441083    361943   82.1%
+
+real	1m16.996s
+user	1m16.609s
+sys	0m0.369s

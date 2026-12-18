@@ -68,6 +68,7 @@ when you no longer need it so nothing keeps using the credit.
    database and come back with every restart. Running it again could pick
    different domains from a newer Tranco list and overwrite
    `watch-plan.json`, which the recall test and the report need.
+
 3. Keep the laptop plugged in (the battery then also covers power cuts),
    turn off automatic suspend in the power settings, and don't close the
    lid: while it sleeps, nothing is recorded.
@@ -75,17 +76,18 @@ when you no longer need it so nothing keeps using the credit.
 From then on the service records everything that can only be measured
 live:
 
-| What | Where | How often |
-|---|---|---|
-| Throughput, lag, detection delay, prevalence counters (per log and totals) | `stats_snapshots` | every 60 s (`CTWARDEN_STATS_INTERVAL`) |
-| CAA and DNAME of every watched domain and `CTWARDEN_DNS_NAMES` | `dns_observations` | hourly, and within a minute of a watch being added |
-| Matched certificates, with `seen_at` for detection delay | `certificates`, `log_entries`, `matches`, `flags` | as found |
-| Each start: settings, git commit, package versions | `runs` | each start |
-| The log list and CCADB CAA report the run started with | `~/ctwarden-run/lists/` | each start |
+| What                                                                       | Where                                             | How often                                          |
+| -------------------------------------------------------------------------- | ------------------------------------------------- | -------------------------------------------------- |
+| Throughput, lag, detection delay, prevalence counters (per log and totals) | `stats_snapshots`                                 | every 60 s (`CTWARDEN_STATS_INTERVAL`)             |
+| CAA and DNAME of every watched domain and `CTWARDEN_DNS_NAMES`             | `dns_observations`                                | hourly, and within a minute of a watch being added |
+| Matched certificates, with `seen_at` for detection delay                   | `certificates`, `log_entries`, `matches`, `flags` | as found                                           |
+| Each start: settings, git commit, package versions                         | `runs`                                            | each start                                         |
+| The log list and CCADB CAA report the run started with                     | `~/ctwarden-run/lists/`                           | each start                                         |
 
 Lookalike-only hits are all counted in the stats, but only 2% are stored
 (`CTWARDEN_LOOKALIKE_SAMPLE`): watching the Tranco top 100 for lookalikes
-matches about 275,000 certificates an hour. Direct matches, CA
+matched about 40,000 certificates (630,000 log entries) an hour during
+the run. Direct matches, CA
 certificates and flagged certificates are always stored. The 2% is chosen
 by dedup key, so a sample drawn from it is unbiased.
 
@@ -114,11 +116,11 @@ from `cpp-state/`).
 Three cron jobs are installed (`crontab -l`; the lines are in
 `ops/crontab.txt`):
 
-| Job | When | What |
-|---|---|---|
-| `ops/start.sh` | every 5 minutes | starts the service if it isn't running, so it is back within 5 minutes of a crash or reboot (a lock makes sure only one copy runs) |
-| `ops/check.sh` | every 15 minutes | one status line in `~/ctwarden-run/health.log`, and a desktop notification if the service isn't answering, database writes fail, a log stops, stats stop being saved, the last backup is over a day old, or the disk is nearly full |
-| `ops/backup.sh` | 4:00 every night | a consistent copy of the database and the log positions in `~/ctwarden-run/backup`, and in `CTWARDEN_BACKUP_DEST` if set |
+| Job             | When             | What                                                                                                                                                                                                                                |
+| --------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ops/start.sh`  | every 5 minutes  | starts the service if it isn't running, so it is back within 5 minutes of a crash or reboot (a lock makes sure only one copy runs)                                                                                                  |
+| `ops/check.sh`  | every 15 minutes | one status line in `~/ctwarden-run/health.log`, and a desktop notification if the service isn't answering, database writes fail, a log stops, stats stop being saved, the last backup is over a day old, or the disk is nearly full |
+| `ops/backup.sh` | 4:00 every night | a consistent copy of the database and the log positions in `~/ctwarden-run/backup`, and in `CTWARDEN_BACKUP_DEST` if set                                                                                                            |
 
 - **Check on it** morning and evening: `ops/check.sh` (logs "behind" are
   catching up and are not a problem by themselves), and
@@ -148,7 +150,7 @@ DNS observations. Certificates issued while it was down are found when it
 catches up; `performance` reports their detection delay separately, since
 it measures the downtime rather than the monitor.
 
-## 3. During the week
+## 3. During the experiment
 
 - Issue test certificates for YOUR_TEST_DOMAIN from two CAs (for example
   Let's Encrypt with certbot, and ZeroSSL or Google Trust Services with
@@ -200,9 +202,14 @@ real DNS can't safely produce: CAA violations and DNAME condition 4 (the
 target gone):
 
 ```json
-{"records": {"example.com": {"CAA": [[0, "issue", "letsencrypt.org"]]},
-             "old.example.com": {"DNAME": ["gone.example"]}},
- "nxdomain": ["gone.example"], "ttl": 3600}
+{
+  "records": {
+    "example.com": { "CAA": [[0, "issue", "letsencrypt.org"]] },
+    "old.example.com": { "DNAME": ["gone.example"] }
+  },
+  "nxdomain": ["gone.example"],
+  "ttl": 3600
+}
 ```
 
 The replay summary lines also give each library's entries per second on

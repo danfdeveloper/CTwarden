@@ -1,0 +1,1052 @@
+[
+ {
+  "id": 1,
+  "domain": "uconn.edu",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 2,
+  "domain": "glossr.io",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 3,
+  "domain": "senja.io",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 4,
+  "domain": "mammut.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 5,
+  "domain": "retailrocket.net",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 6,
+  "domain": "llnl.gov",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 7,
+  "domain": "geoclock.net",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 8,
+  "domain": "ikea.com.tw",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 9,
+  "domain": "3cloudhost.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 10,
+  "domain": "euro.com.pl",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 11,
+  "domain": "favi.sk",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 12,
+  "domain": "ala.org.au",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 13,
+  "domain": "hotelmix.co.uk",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 14,
+  "domain": "agl008.shop",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 15,
+  "domain": "cvent-assets.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 16,
+  "domain": "totalbattle.dev",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 17,
+  "domain": "seedit4.me",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 18,
+  "domain": "grfc.ru",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 19,
+  "domain": "swedbank.ee",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 20,
+  "domain": "beobuild.rs",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 21,
+  "domain": "sah1.ye",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 22,
+  "domain": "iteso.mx",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 23,
+  "domain": "ncore.pro",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 24,
+  "domain": "csftr.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 25,
+  "domain": "oscaro.es",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 26,
+  "domain": "new-line.net",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 27,
+  "domain": "hdbank.com.vn",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 28,
+  "domain": "playerinfinite.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 29,
+  "domain": "tk1971game.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 30,
+  "domain": "wkow.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 31,
+  "domain": "cubicmotion.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 32,
+  "domain": "wwltv.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 33,
+  "domain": "1ahostingpro.ch",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 34,
+  "domain": "strip-chat.app",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 35,
+  "domain": "zcall.com.br",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 36,
+  "domain": "bestsrv.de",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 37,
+  "domain": "brightcove.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 38,
+  "domain": "filbet.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 39,
+  "domain": "clerk.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 40,
+  "domain": "tartantoday.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 41,
+  "domain": "cineextremo.net",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 42,
+  "domain": "vegaspluswin.net",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 43,
+  "domain": "gameseal.com",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 44,
+  "domain": "sopharmacy.bg",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 45,
+  "domain": "vitalk.net",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 46,
+  "domain": "xhzone.life",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 47,
+  "domain": "sili.com.br",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 48,
+  "domain": "attendance.gov.np",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 49,
+  "domain": "spreadshirtmedia.net",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 50,
+  "domain": "posse.mobi",
+  "subdomains": true,
+  "lookalikes": false,
+  "group": "correctness"
+ },
+ {
+  "id": 51,
+  "domain": "google.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 52,
+  "domain": "cloudflare.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 53,
+  "domain": "amazonaws.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 54,
+  "domain": "facebook.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 55,
+  "domain": "ezviz7.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 56,
+  "domain": "fbcdn.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 57,
+  "domain": "gstatic.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 58,
+  "domain": "googleapis.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 59,
+  "domain": "microsoft.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 60,
+  "domain": "youtube.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 61,
+  "domain": "akamai.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 62,
+  "domain": "apple.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 63,
+  "domain": "instagram.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 64,
+  "domain": "hicloudcam.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 65,
+  "domain": "akamaiedge.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 66,
+  "domain": "linkedin.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 67,
+  "domain": "azure.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 68,
+  "domain": "twitter.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 69,
+  "domain": "appsflyersdk.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 70,
+  "domain": "akadns.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 71,
+  "domain": "mail.ru",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 72,
+  "domain": "googlevideo.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 73,
+  "domain": "googletagmanager.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 74,
+  "domain": "cloudfront.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 75,
+  "domain": "domaincontrol.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 76,
+  "domain": "amazon.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 77,
+  "domain": "office.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 78,
+  "domain": "centinel-analytica.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 79,
+  "domain": "gwfb.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 80,
+  "domain": "live.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 81,
+  "domain": "sharepoint.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 82,
+  "domain": "aaplimg.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 83,
+  "domain": "dzen.ru",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 84,
+  "domain": "github.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 85,
+  "domain": "gtld-servers.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 86,
+  "domain": "cloud.microsoft",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 87,
+  "domain": "triplinkintl.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 88,
+  "domain": "trafficmanager.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 89,
+  "domain": "wikipedia.org",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 90,
+  "domain": "netflix.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 91,
+  "domain": "office.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 92,
+  "domain": "apple-dns.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 93,
+  "domain": "fastly.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 94,
+  "domain": "whatsapp.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 95,
+  "domain": "bing.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 96,
+  "domain": "x.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 97,
+  "domain": "pv-cdn.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 98,
+  "domain": "doubleclick.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 99,
+  "domain": "googleusercontent.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 100,
+  "domain": "youtu.be",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 101,
+  "domain": "windows.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 102,
+  "domain": "googlesyndication.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 103,
+  "domain": "pinterest.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 104,
+  "domain": "cloudflare.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 105,
+  "domain": "zoom.us",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 106,
+  "domain": "icloud.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 107,
+  "domain": "microsoftonline.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 108,
+  "domain": "goo.gl",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 109,
+  "domain": "wordpress.org",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 110,
+  "domain": "adobe.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 111,
+  "domain": "whatsapp.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 112,
+  "domain": "tiktok.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 113,
+  "domain": "wa.me",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 114,
+  "domain": "skype.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 115,
+  "domain": "windowsupdate.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 116,
+  "domain": "h264.io",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 117,
+  "domain": "gvt1.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 118,
+  "domain": "gandi.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 119,
+  "domain": "digicert.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 120,
+  "domain": "googledomains.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 121,
+  "domain": "myfritz.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 122,
+  "domain": "yahoo.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 123,
+  "domain": "a2z.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 124,
+  "domain": "tiktokcdn.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 125,
+  "domain": "edgekey.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 126,
+  "domain": "lsrelayaccess.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 127,
+  "domain": "w2rt6byl5nf1opmc-a.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 128,
+  "domain": "spotify.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 129,
+  "domain": "amazonvideo.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 130,
+  "domain": "opera.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 131,
+  "domain": "b-cdn.net",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 132,
+  "domain": "roblox.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 133,
+  "domain": "vimeo.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 134,
+  "domain": "aws.dev",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 135,
+  "domain": "epicgames.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 136,
+  "domain": "baidu.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 137,
+  "domain": "ntp.org",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 138,
+  "domain": "qq.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 139,
+  "domain": "3gppnetwork.org",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 140,
+  "domain": "tiktokv.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 141,
+  "domain": "workers.dev",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 142,
+  "domain": "cdninstagram.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 143,
+  "domain": "nginx.org",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 144,
+  "domain": "mozilla.org",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 145,
+  "domain": "intuit.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 146,
+  "domain": "cdn77.org",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 147,
+  "domain": "f5.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 148,
+  "domain": "blogspot.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 149,
+  "domain": "t.me",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ },
+ {
+  "id": 150,
+  "domain": "wordpress.com",
+  "subdomains": false,
+  "lookalikes": true,
+  "group": "lookalike"
+ }
+]

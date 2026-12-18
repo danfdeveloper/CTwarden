@@ -1,0 +1,11 @@
+{"records": {
+   "glossr.io":                 {"CAA": [[0, "issue", "letsencrypt.org"], [0, "issuewild", "letsencrypt.org"]]},
+   "d1.ctwtest.glossr.io":      {"DNAME": ["t1.ctwtest.glossr.io"], "CAA": [[0, "issue", "digicert.com"]]},
+   "www.t1.ctwtest.glossr.io":  {"CAA": [[0, "issue", "letsencrypt.org"]]},
+   "t1.ctwtest.glossr.io":      {"A": ["192.0.2.1"]},
+   "d2.ctwtest.glossr.io":      {"DNAME": ["t2.ctwtest.glossr.io"]},
+   "t2.ctwtest.glossr.io":      {"A": ["192.0.2.2"]},
+   "d3.ctwtest.glossr.io":      {"DNAME": ["t3b.ctwtest.glossr.io"]}
+ },
+ "nxdomain": ["t3b.ctwtest.glossr.io"],
+ "ttl": 3600}

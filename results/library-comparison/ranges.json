@@ -1,0 +1,322 @@
+{
+ "TrustAsia log2026a": [
+  3090355547,
+  3097493137
+ ],
+ "Let's Encrypt Sycamore2026h2": [
+  1139364843,
+  1148294895
+ ],
+ "Geomys Tuscolo2026h2": [
+  1100745689,
+  1111479580
+ ],
+ "IPng Networks Gouda2026h2": [
+  1288703061,
+  1297097926
+ ],
+ "Sectigo Tiger2026h2": [
+  2533367309,
+  2544005811
+ ],
+ "TrustAsia HETU2027": [
+  984299665,
+  1061257156
+ ],
+ "Geomys Trastevere2027h1": [
+  196449362,
+  252295563
+ ],
+ "Google PlumbersArms2027h1": [
+  1265306816,
+  1410323783
+ ],
+ "Microsec Eszigno2027h1": [
+  428802046,
+  512721122
+ ],
+ "Sectigo Tiger2027h1": [
+  1346548986,
+  1492821486
+ ],
+ "DigiCert Wyvern2027h2": [
+  41358,
+  64158
+ ],
+ "Google ParcelYard2027h2": [
+  12007,
+  29759
+ ],
+ "IPng Networks Halloumi2027h2": [
+  22611,
+  39281
+ ],
+ "Sectigo Statue2027h2": [
+  3932,
+  18320
+ ],
+ "TrustAsia Luoshu2028h1": [
+  6983,
+  7463
+ ],
+ "GoDaddy Aquamarine2028h1": [
+  5074,
+  5528
+ ],
+ "Microsec Eszigno2028h1": [
+  4908,
+  5313
+ ],
+ "Let's Encrypt Willow2028h2": [
+  3994,
+  4424
+ ],
+ "Geomys Tuscolo2028h2": [
+  124272,
+  135313
+ ],
+ "IPng Networks Halloumi2028h2": [
+  5307,
+  5746
+ ],
+ "TrustAsia log2026b": [
+  3111296637,
+  3118460391
+ ],
+ "DigiCert Sphinx2026h2": [
+  2219566667,
+  2229840847
+ ],
+ "GoDaddy Aquamarine2026h2": [
+  59897225,
+  66145798
+ ],
+ "IPng Networks Halloumi2026h2a": [
+  1342363536,
+  1351121010
+ ],
+ "Let's Encrypt Willow2027h1": [
+  1624423013,
+  1752398602
+ ],
+ "Cloudflare Nimbus2027": [
+  1562791219,
+  1717588962
+ ],
+ "Geomys Tuscolo2027h1": [
+  1022315131,
+  1148000000
+ ],
+ "HARICA Selene2027h1": [
+  374954934,
+  478168542
+ ],
+ "Sectigo Elephant2027h1": [
+  1305890462,
+  1433400282
+ ],
+ "Let's Encrypt Willow2027h2": [
+  15182882,
+  34788474
+ ],
+ "Geomys Trastevere2027h2": [
+  124291,
+  149272
+ ],
+ "Google PlumbersArms2027h2": [
+  12037,
+  29827
+ ],
+ "Microsec Eszigno2027h2": [
+  4899,
+  19290
+ ],
+ "Sectigo Tiger2027h2": [
+  33986,
+  56229
+ ],
+ "TrustAsia Taiji2028h1": [
+  5662,
+  6137
+ ],
+ "HARICA Selene2028h1": [
+  4444,
+  4919
+ ],
+ "Sectigo Monument2028h1": [
+  3929,
+  4339
+ ],
+ "TrustAsia Luoshu2028h2": [
+  7241,
+  7744
+ ],
+ "GoDaddy Aquamarine2028h2": [
+  5013,
+  5483
+ ],
+ "Microsec Eszigno2028h2": [
+  4852,
+  5287
+ ],
+ "Cloudflare Nimbus2026": [
+  6871265989,
+  6895448792
+ ],
+ "DigiCert Wyvern2026h2": [
+  2269589967,
+  2280079199
+ ],
+ "Google ParcelYard2026h2": [
+  1691296025,
+  1700075799
+ ],
+ "Microsec Eszigno2026h2": [
+  91922992,
+  101752762
+ ],
+ "Let's Encrypt Sycamore2027h1": [
+  1688290527,
+  1820177086
+ ],
+ "DigiCert Sphinx2027h1": [
+  896924291,
+  1023263706
+ ],
+ "GoDaddy Aquamarine2027h1": [
+  380503302,
+  429851404
+ ],
+ "IPng Networks Gouda2027h1": [
+  697050877,
+  800285952
+ ],
+ "Sectigo Monument2027h1": [
+  498476902,
+  606456493
+ ],
+ "Let's Encrypt Sycamore2027h2": [
+  12807900,
+  32449279
+ ],
+ "Geomys Tuscolo2027h2": [
+  147710,
+  179860
+ ],
+ "HARICA Selene2027h2": [
+  4409,
+  15333
+ ],
+ "Sectigo Elephant2027h2": [
+  34764,
+  58491
+ ],
+ "Let's Encrypt Willow2028h1": [
+  3924,
+  4340
+ ],
+ "Geomys Trastevere2028h1": [
+  124248,
+  135256
+ ],
+ "IPng Networks Gouda2028h1": [
+  5347,
+  5748
+ ],
+ "Sectigo Statue2028h1": [
+  3928,
+  4340
+ ],
+ "TrustAsia Taiji2028h2": [
+  5852,
+  6352
+ ],
+ "HARICA Selene2028h2": [
+  4347,
+  4837
+ ],
+ "Sectigo Monument2028h2": [
+  3900,
+  4341
+ ],
+ "Let's Encrypt Willow2026h2": [
+  1085574551,
+  1093586813
+ ],
+ "Geomys Trastevere2026h2": [
+  65848904,
+  73762734
+ ],
+ "Google PlumbersArms2026h2": [
+  1690694911,
+  1699481995
+ ],
+ "Sectigo Elephant2026h2": [
+  2131591668,
+  2142146198
+ ],
+ "TrustAsia Luoshu2027": [
+  984352256,
+  1057415936
+ ],
+ "DigiCert Wyvern2027h1": [
+  990133837,
+  1132145514
+ ],
+ "Google ParcelYard2027h1": [
+  1264899585,
+  1409832361
+ ],
+ "IPng Networks Halloumi2027h1": [
+  895845632,
+  1038727680
+ ],
+ "Sectigo Statue2027h1": [
+  498571372,
+  606549976
+ ],
+ "DigiCert Sphinx2027h2": [
+  41293,
+  62970
+ ],
+ "GoDaddy Aquamarine2027h2": [
+  5077,
+  15259
+ ],
+ "IPng Networks Gouda2027h2": [
+  22808,
+  39437
+ ],
+ "Sectigo Monument2027h2": [
+  3924,
+  18313
+ ],
+ "Let's Encrypt Sycamore2028h1": [
+  3909,
+  4320
+ ],
+ "Geomys Tuscolo2028h1": [
+  124321,
+  135334
+ ],
+ "IPng Networks Halloumi2028h1": [
+  5383,
+  5787
+ ],
+ "Let's Encrypt Sycamore2028h2": [
+  3986,
+  4414
+ ],
+ "Geomys Trastevere2028h2": [
+  124220,
+  135269
+ ],
+ "IPng Networks Gouda2028h2": [
+  5306,
+  5745
+ ],
+ "Sectigo Statue2028h2": [
+  3890,
+  4334
+ ]
+}

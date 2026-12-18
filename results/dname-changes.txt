@@ -1,0 +1,12 @@
+d1.ctwtest.glossr.io:
+  2026-12-07T07:50:10.155954+00:00  -> t1.ctwtest.glossr.io
+d2.ctwtest.glossr.io:
+  2026-12-07T07:50:10.376942+00:00  -> t2.ctwtest.glossr.io
+d3.ctwtest.glossr.io:
+  2026-12-07T07:50:10.511441+00:00  -> t3a.ctwtest.glossr.io
+  2026-12-08T19:30:14.328129+00:00  -> t3b.ctwtest.glossr.io
+    certificate 55295 ['www.d3.ctwtest.glossr.io'] issued 2026-12-10T05:13:26.992000+00:00 after the change to t3b.ctwtest.glossr.io: condition 3 holds; monitor flagged conditions [3]
+
+real	0m3.904s
+user	0m2.640s
+sys	0m1.264s

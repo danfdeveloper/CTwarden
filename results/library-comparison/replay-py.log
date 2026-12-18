@@ -1,0 +1,5 @@
+{"seconds": 117.674, "results": 36605, "entries": 1287108, "certs": 1287108, "precerts": 807186, "wildcard": 242530, "ca": 66, "matched": 36539, "flagged": 66, "lookalike": 36533, "lookalike_tld_swap": 8743, "lookalike_word_added": 24227, "lookalike_typo": 5218, "lookalike_subdomain_embed": 53, "matched_direct": 6, "entries_per_second": 10937.9}
+
+real	1m59.611s
+user	1m57.785s
+sys	0m1.780s

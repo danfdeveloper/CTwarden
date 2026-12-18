@@ -1,0 +1,8 @@
+technique        labelled  real lookalikes  precision
+---------------  --------  ---------------  ---------
+homoglyph              20               19       0.95
+subdomain_embed        60               54        0.9
+tld_swap               60                0          0
+typo                   60                1     0.0167
+word_added             60                0          0
+all                   260               74      0.285
